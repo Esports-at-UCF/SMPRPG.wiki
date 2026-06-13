@@ -1,46 +1,69 @@
-## Tool Progression
+# Content
+1. Introduction
+2. Key Words
+3. Ore Progression
+4. Pickaxes 
 
-key
-power = base power rating
-req = mining level requirement
-bp = breaking power
+# Introduction 
+Vanilla mining has been completely reworked to include new tools and ores. 
 
-wooden pickaxe common 2power 0req 1bp
+Pickaxes have a mining level requirement to use while ores have a breaking power requirement to be mined. These higher breaking powers call for better pickaxes to be used to mine them.
 
-tin pickaxe common 3power 2req 2bp
 
-copper pickaxe common 4power 4req 2bp
+# Key Words
+### Breaking Power 
+The power tools have to break ores. 
 
-silver pickaxe common 5power 5req 2bp
+### Mining Level
+The Player’s mining level. Increased by mining ores and repairing tools.
 
-bronze pickaxe common 6power 6req 3bp
+# Ore Progression 
+### Breaking Power 1
+- Tin Ore
+- Copper Ore
+- Silver Ore
 
-iron pickaxe common 7power 7req 3bp
+### Breaking Power 2
+- Iron Ore
 
-golden pickaxe common 10power 10req 3bp
+### Breaking Power 3
+- Gold Ore
 
-rose gold pickaxe uncommon 12power 12req 3bp
+### Breaking Power 4
+- 
 
-steel pickaxe uncommon 11power 11req 4bp
+### Breaking Power 5
+- Tungsten
 
-mithril pickaxe uncommon 13power 13req 4bp
+### Breaking Power 6
+- Cobalt
+- Orichalcum
+- Palladium
+- Platinum 
 
-titanium pickaxe rare 15power 15req 5bp
+### Breaking Power 7
+- Gravitite
 
-adamantium pickaxe rare 18power 18req 5bp
-
-tungsten pickaxe uncommon 24power 24req 6bp
-
-cobalt pickaxe rare 30power 28req 7bp
-
-platinum pickaxe rare 30power 28req 7bp
-
-orichalcum pickaxe rare 30power 30req 7bp
-
-palladium pickaxe rare 30power 30req 7bp
-
-aetherium pickaxe epic 40power 35req 8bp
-
-netherite pickaxe epic 40power 35req 8bp
-
-dragonsteel pickaxe legendary 45power 45req 9bp
+# Pickaxes
+| Pickaxe | Rarity | Breaking Power | Mining Level Requirement | Power Level |
+| :---: | :---: | :---: | :---: | :---: |
+| **Wooden Pickaxe** | Common | 1 BP  | 0 ML | 2 PL |
+| **Tin Pickaxe** | Common | 2 BP | 2 ML | 3 PL |
+| **Copper Pickaxe** | Common | 2 BP | 4 ML | 4 PL |
+| **Silver Pickaxe** | Common | 2 BP | 5 ML | 5 PL |
+| **Bronze Pickaxe** | Common | 3 BP | 6 ML | 6 PL |
+| **Iron Pickaxe** | Common | 3 BP | 7 ML | 7 PL |
+| **Golden Pickaxe** | Common | 3 BP | 10 ML | 10 PL |
+| **Rose Gold Pickaxe** | Uncommon | 3 BP | 12 ML | 12 PL |
+| **Steel Pickaxe** | Uncommon | 4 BP | 11 ML | 11 PL |
+| **Mithril Pickaxe** | Uncommon | 4 BP | 13 ML | 13 PL |
+| **Titanium Pickaxe** | Rare | 5 BP | 15 ML | 15 PL |
+| **Adamantium Pickaxe** | Rare | 5 BP | 18 ML | 18 PL |
+| **Tungsten Pickaxe** | Uncommon | 6 BP | 24 ML | 24 PL |
+| **Cobalt Pickaxe** | Rare | 7 BP | 28 ML | 30 PL |
+| **Platinum Pickaxe** | Rare | 7 BP | 28 ML | 30 PL | 
+| **Orichalcum Pickaxe** | Rare | 7 BP | 30 ML | 30 PL |
+| **Palladium Pickaxe** | Rare | 7 BP | 30 ML | 30 PL |
+| **Aetherium Pickaxe** | Epic | 8 PB | 35 ML | 40 PL |
+| **Netherite Pickaxe** | Epic | 8 PB | 35 ML | 40 PL |
+| **Dragonsteel Pickaxe** | Legendary | 9 PB | 45 ML | 45 PL | 
