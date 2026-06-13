@@ -1,0 +1,1 @@
+todo (talk about the various type of weapons, such as wands, knives, shortbows, swords etc)
