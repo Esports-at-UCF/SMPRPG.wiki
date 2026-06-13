@@ -1,0 +1,1 @@
+todo (talk about magic, spells, tomes, mana etc.)
