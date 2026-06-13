@@ -1,0 +1,1 @@
+todo (go over how to use the /search or /recipe command to view all the items in the game and their crafting recipes)
