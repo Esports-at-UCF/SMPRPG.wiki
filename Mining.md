@@ -1,13 +1,13 @@
 # Content
-1. Introduction
-2. Key Words
-3. Ore Progression
-4. Pickaxes 
+1. [Introduction](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#introduction)
+2. [Key Words](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#key-words)
+3. [Ore Progression](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#ore-progression)
+4. [Pickaxes](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#pickaxes)
 
 # Introduction 
 Vanilla mining has been completely reworked to include new tools and ores. 
 
-Pickaxes have a mining level requirement to use while ores have a breaking power requirement to be mined. These higher breaking powers call for better pickaxes to be used to mine them.
+Pickaxes have a [mining level](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#mining-level) requirement to use while ores have a [breaking power](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#breaking-power) requirement to be mined. These higher breaking powers call for better pickaxes to be used to mine them.
 
 
 # Key Words
