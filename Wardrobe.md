@@ -1,1 +1,1 @@
-todo
+todo (talk about the /wardrobe command, what its purpose is, how to upgrade it, etc.)
