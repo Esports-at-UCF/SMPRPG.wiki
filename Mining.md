@@ -7,12 +7,18 @@
 # Introduction 
 Vanilla mining has been completely reworked to include new tools and ores. 
 
-Pickaxes have a [mining level](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#mining-level) requirement to use while ores have a [breaking power](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#breaking-power) requirement to be mined. These higher breaking powers call for better pickaxes to be used to mine them.
+Pickaxes have a [mining level](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#mining-level) requirement to use while ores have a [breaking power](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#breaking-power) requirement to be mined. These higher breaking powers call for better pickaxes to be used to mine them. Pickaxes vary in terms of breaking power, [harvest speed](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#harvest-speed), and [fortune](https://github.com/Esports-at-UCF/SMPRPG/wiki/Mining#fortune). 
 
 
 # Key Words
 ### Breaking Power 
 The power tools have to break ores. 
+
+#### Harvest Speed 
+Speed at which you mine blocks.
+
+### Fortune
+Increased chances of multiple or extra drops
 
 ### Mining Level
 The Player’s mining level. Increased by mining ores and repairing tools.
@@ -30,19 +36,20 @@ The Player’s mining level. Increased by mining ores and repairing tools.
 - Gold Ore
 
 ### Breaking Power 4
-- 
+- Mithril 
 
 ### Breaking Power 5
-- Tungsten
+- Tungsten (NETHER)
+- Dense Mithril
+- Adamantium
+- Titanium
 
 ### Breaking Power 6
-- Cobalt
-- Orichalcum
-- Palladium
-- Platinum 
+- Cobalt (NETHER)
+- Orichalcum (NETHER)
 
 ### Breaking Power 7
-- Gravitite
+- Ancient Debris (NETHER)
 
 # Pickaxes
 | Pickaxe | Rarity | Breaking Power | Mining Level Requirement | Power Level |
