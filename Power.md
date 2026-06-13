@@ -1,0 +1,1 @@
+todo (explain the concept of what "power rating" is and how to increase it.)
