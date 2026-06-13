@@ -37,6 +37,7 @@ The Player’s mining level. Increased by mining ores and repairing tools.
 
 ### Breaking Power 4
 - Mithril 
+- Emerald Ore
 
 ### Breaking Power 5
 - Tungsten (NETHER)
