@@ -1,0 +1,1 @@
+todo (talk about item value, coins etc)
