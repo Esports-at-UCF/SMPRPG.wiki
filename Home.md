@@ -5,7 +5,7 @@ Here you can find plenty of information about various mechanics and how things w
 
 **Minecraft Version:** 26.1.2
 
-**Server IP:** XXX
+**Server IP:** `mc.esportsatucf.com`
 
 # Content
 ### IMPORTANT NOTE 
