@@ -1,13 +1,13 @@
 # Content
-1. Introduction
-2. Key Words
-3. Runes
-4. Enchantment Table Setup
+1. [Introduction](https://github.com/Esports-at-UCF/SMPRPG/wiki/Enchanting#introduction)
+2. [Key Words](https://github.com/Esports-at-UCF/SMPRPG/wiki/Enchanting#key-words)
+3. [Runes](https://github.com/Esports-at-UCF/SMPRPG/wiki/Enchanting#runes)
+4. [Enchantment Table Setup](https://github.com/Esports-at-UCF/SMPRPG/wiki/Enchanting#enchantment-table-setup)
 
 # Introduction
 The old/vanilla enchantment system has been completely reconstructed. ALL enchantments must be applied through scrolls which are found around the world from mobs and chests.
 
-These scrolls can then be applied to your items in an enchantment table. Each scroll has a  “reagent” requirement, a magic level requirement, and a “Bookshelf Power” requirement needed to successfully apply the enchantment. Scrolls are consumed on use.
+These scrolls can then be applied to your items in an enchantment table. Each scroll has a [reagent](https://github.com/Esports-at-UCF/SMPRPG/wiki/Enchanting#reagents) requirement, a [magic level](https://github.com/Esports-at-UCF/SMPRPG/wiki/Enchanting#magic-level) requirement, and a [bookshelf power](https://github.com/Esports-at-UCF/SMPRPG/wiki/Enchanting#bookshelf-power) requirement needed to successfully apply the enchantment. Scrolls are consumed on use.
 
 # Key Words
 ### Reagents 
